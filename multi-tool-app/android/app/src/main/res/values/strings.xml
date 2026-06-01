@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MultiTools</string>
+    <string name="title_activity_main">MultiTools</string>
+    <string name="package_name">com.multitools.app</string>
+    <string name="custom_url_scheme">com.multitools.app</string>
+</resources>
